@@ -26,11 +26,11 @@ GitHub Pages serves `main`, so a push there publishes to devices: only after the
 
 ## Rules
 
-- Packages come from the tweak repositories, built on revenant; nothing here builds or patches them.
+- Packages come from the repositories built on revenant (classicgram and the tweaks); nothing here builds or patches them.
 - No rebase, amend, reset, stash or force push. Commit messages are in English. The repository is public: nothing
   personal or secret is committed (phone numbers, device identifiers, Wi-Fi names, account data, keys).
 - Stop only processes you started, by pid. Volumes, partitions, quotas and system settings (`diskutil`, `mdutil`,
   `tmutil` and the like) change only after the owner's explicit yes; nothing temporary is left at the system level.
 - Delete your own scratch when the task ends.
-- Disk: all iOS work stays under 20 GB; cydia's share is 0.4 GB. Published versions stay, so growth comes only from
-  new releases.
+- Tracked files hold no path of this machine and no link to a file outside the repository; an upstream is named by
+  its version or commit. Describing where a tool keeps its cache (`~/.revenant`, `~/.xmake`) is fine.
