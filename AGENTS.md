@@ -23,3 +23,14 @@ GitHub Pages serves `main`, so a push there publishes to devices: only after the
 - Index only through `tools/publish.lua`: `dpkg-scanpackages` without `-m` drops every version but the newest.
 - `.nojekyll` stays, so Pages serves the index files unprocessed.
 - A commit subject is a plain imperative sentence, no type prefix.
+
+## Rules
+
+- Packages come from the tweak repositories, built on revenant; nothing here builds or patches them.
+- No rebase, amend, reset, stash or force push. Commit messages are in English. The repository is public: nothing
+  personal or secret is committed (phone numbers, device identifiers, Wi-Fi names, account data, keys).
+- Stop only processes you started, by pid. Volumes, partitions, quotas and system settings (`diskutil`, `mdutil`,
+  `tmutil` and the like) change only after the owner's explicit yes; nothing temporary is left at the system level.
+- Delete your own scratch when the task ends.
+- Disk: all iOS work stays under 20 GB; cydia's share is 0.4 GB. Published versions stay, so growth comes only from
+  new releases.
