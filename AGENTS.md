@@ -31,6 +31,6 @@ GitHub Pages serves `main`, so a push there publishes to devices: only after the
   personal or secret is committed (phone numbers, device identifiers, Wi-Fi names, account data, keys).
 - Stop only processes you started, by pid. Volumes, partitions, quotas and system settings (`diskutil`, `mdutil`,
   `tmutil` and the like) change only after the owner's explicit yes; nothing temporary is left at the system level.
-- Delete your own scratch when the task ends.
+- Scratch of a task lives in its worktree and goes with it.
 - Tracked files hold no path of this machine and no link to a file outside the repository; an upstream is named by
   its version or commit. Describing where a tool keeps its cache (`~/.revenant`, `~/.xmake`) is fine.
